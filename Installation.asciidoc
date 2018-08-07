@@ -1,0 +1,4 @@
+Install OKJS for your website
+<script src="https://github.com/lolsuperscratch/OKJS/raw/master/okjs.js"></script>
+
+you can now use OKJS.require("url of file"), OKJS.foreach(["a","b","c"], function (value) {console.log(value)})
